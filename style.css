@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f7f9fc;
+  color: #333;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: #0d47a1;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+/* ===== HAMBURGER ===== */
+.hamburger {
+  width: 30px;
+  cursor: pointer;
+}
+.hamburger span {
+  display: block;
+  height: 3px;
+  background: #fff;
+  margin: 6px 0;
+  transition: 0.4s;
+}
+
+/* ===== MOBILE NAV ===== */
+.mobile-nav {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: #0d47a1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+.mobile-nav a {
+  color: #fff;
+  padding: 14px 20px;
+  text-decoration: none;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.mobile-nav a:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.nav-apply {
+  background: #ff6f00;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ACTIVE MENU */
+.mobile-nav.active {
+  max-height: 500px;
+  opacity: 1;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s;
+}
+.hero-slide.active {
+  opacity: 1;
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 20px;
+}
+.cta-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #ff6f00;
+  padding: 12px 28px;
+  border-radius: 30px;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  padding: 70px 20px;
+  text-align: center;
+}
+.section.light {
+  background: #eef3fb;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  width: 260px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.apply {
+  background: #0d47a1;
+  color: #fff;
+}
+
+.footer {
+  background: #0d47a1;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  padding: 14px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 22px;
+}
